@@ -1,0 +1,1 @@
+SELECT * FROM elitecare_db.medical_records;
